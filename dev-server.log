@@ -1,0 +1,40 @@
+
+> vibe-prototype@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.4
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3s
+ ○ Compiling / ...
+ ✓ Compiled / in 4.1s (656 modules)
+ GET / 307 in 4441ms
+ ○ Compiling /auth/login ...
+ ✓ Compiled /auth/login in 4.1s (648 modules)
+ GET /auth/login 200 in 3938ms
+ ○ Compiling /api/dump ...
+ ✓ Compiled /api/dump in 835ms (524 modules)
+ POST /api/dump 401 in 1671ms
+ POST /api/dump 401 in 10ms
+ POST /api/dump 401 in 12ms
+ GET /api/dump 405 in 9ms
+ ✓ Compiled /auth/callback in 156ms (526 modules)
+ GET /auth/callback 307 in 212ms
+ GET /auth/login?error=callback_error 200 in 113ms
+ GET /auth/login 200 in 75ms
+ ✓ Compiled /_not-found in 252ms (801 modules)
+ GET /nonexistent-page 404 in 985ms
+ GET /nonexistent-page 404 in 40ms
+ GET /some-other-page 404 in 29ms
+ ✓ Compiled / in 269ms (355 modules)
+ GET / 307 in 1017ms
+ ✓ Compiled /auth/login in 188ms (359 modules)
+ GET /auth/login 200 in 377ms
+ GET /auth/login 200 in 70ms
+ ✓ Compiled /auth/callback in 152ms (387 modules)
+ GET /auth/callback 307 in 757ms
+ GET /auth/login?error=callback_error 200 in 133ms
+ GET /auth/login 200 in 74ms
+ GET /auth/login 200 in 52ms
