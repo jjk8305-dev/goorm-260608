@@ -28,7 +28,7 @@
     .container{max-width:var(--maxW);margin:48px auto;padding:28px;display:grid;grid-template-columns:1fr;gap:28px;}
 
     /* Header / Hero */
-    .hero{display:flex;gap:28px;align-items:center;justify-content:space-between;padding:28px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:18px;box-shadow:0 6px 30px rgba(2,6,23,0.6);backdrop-filter: blur(6px);}
+    .hero{display:flex;gap:28px;align-items:center;justify-content:space-between;padding:28px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:18px;box-shadow:0 6px 30px rgba(2,6,23,0.6);backdrop-filter: blur(6px);}    
     .brand{display:flex;gap:16px;align-items:center;}
     .logo{
       width:64px;height:64px;border-radius:12px;
@@ -60,15 +60,13 @@
     .panel{background:var(--glass);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.02);}
     .spec{display:flex;flex-direction:column;gap:12px;}
     .spec .row{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;}
-    .screenshot{
-      height:220px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;border:1px dashed rgba(255,255,255,0.03);
-    }
+    .screenshot{display:block;width:100%;height:220px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);color:var(--muted);font-size:13px;border:1px dashed rgba(255,255,255,0.03);object-fit:cover}
 
     footer{display:flex;justify-content:space-between;align-items:center;padding:18px;color:var(--muted);font-size:13px;border-radius:12px;background:transparent;border-top:1px solid rgba(255,255,255,0.02);}
 
     /* responsive */
     @media (max-width:980px){
-      .grid{grid-template-columns:repeat(2,1fr);}
+      .grid{grid-template-columns:repeat(2,1fr);}      
       .details{grid-template-columns:1fr;}
       .hero{flex-direction:column;align-items:flex-start;}
       .hero-cta{width:100%;}
@@ -83,7 +81,7 @@
 <body>
   <!--
     이 HTML은 "클로드" 스타일의 간결하고 현대적인 랜딩 레이아웃을 참조해 작성되었습니다.
-    텍스트(제품명, 기능 설명)는 사용하실 파일의 실제 기능에 맞게 수정하세요.
+    첨부된 `assets/screenshot.svg`는 자리표시자(placeholder) 스크린샷입니다. 실제 스크린샷으로 교체하세요.
   -->
 
   <main class="container" role="main">
@@ -162,7 +160,7 @@
 
       <aside>
         <div class="panel">
-          <div class="screenshot">스크린샷 또는 미리보기 영역 (이미지로 교체)</div>
+          <img src="assets/screenshot.svg" alt="스크린샷 또는 미리보기 영역" class="screenshot" />
 
           <div style="height:12px"></div>
 
